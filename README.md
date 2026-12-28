@@ -1,1 +1,1 @@
-# fasttelescope.github.io
+# fasttelescope.mkm.fan
